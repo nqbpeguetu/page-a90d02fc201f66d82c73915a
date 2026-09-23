@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mu38id.cn/sitemap.xml
